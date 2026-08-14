@@ -68,7 +68,7 @@ const Projects = () => {
       title: 'project 7',
       description: 'An AI-assisted visual triage system designed to help quickly assess visible exterior building damage after earthquakes. The system analyzes uploaded building images, provides a damage-priority assessment with model confidence, generates visual evidence using Grad-CAM, and produces a downloadable PDF report.',
       technologies: ['Python', 'RestNet18', 'Grad-CAM'],
-      livelink: 'https://safeai-myanmar.netlify.app/',
+      liveLink: 'https://safeai-myanmar.netlify.app/',
     }
   ];
 
