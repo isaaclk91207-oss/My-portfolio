@@ -65,10 +65,10 @@ const Projects = () => {
       liveLink: 'https://personalai-omega.vercel.app',
     },
     {
-      title: 'SafeBuild Myanmar — AI-Powered Earthquake Damage Triage AI • Computer Vision • Disaster Safety • Full-Stack Development',
+      title: 'project 7',
       description: 'An AI-assisted visual triage system designed to help quickly assess visible exterior building damage after earthquakes. The system analyzes uploaded building images, provides a damage-priority assessment with model confidence, generates visual evidence using Grad-CAM, and produces a downloadable PDF report.',
       technologies: ['Python', 'RestNet18', 'Grad-CAM'],
-      livelink: 'https://safeai-myanmar.netlify.app/'
+      livelink: 'https://safeai-myanmar.netlify.app/',
     }
   ];
 
