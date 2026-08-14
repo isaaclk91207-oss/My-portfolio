@@ -63,6 +63,12 @@ const Projects = () => {
       description: 'This is my Personal AI project. It is a memory-based AI project. Phase 1: basic chatbot functionality is working fine. Phase 2: conversation history management is implemented and operational. Phase 3: integrated a sqlite3 database to store conversation history, also working fine. The project is production-ready and includes a complete workflow (User -> Input -> History -> SystemPrompt -> OpenAI client -> LLM response -> History update -> screen).',
       technologies: ['Next.js', 'Python(Flask)', 'sqlite3'],
       liveLink: 'https://personalai-omega.vercel.app',
+    },
+    {
+      title: 'SafeBuild Myanmar — AI-Powered Earthquake Damage Triage AI • Computer Vision • Disaster Safety • Full-Stack Development',
+      description: 'An AI-assisted visual triage system designed to help quickly assess visible exterior building damage after earthquakes. The system analyzes uploaded building images, provides a damage-priority assessment with model confidence, generates visual evidence using Grad-CAM, and produces a downloadable PDF report.',
+      technologies: ['Python', 'RestNet18', 'Grad-CAM'],
+      livelink: 'https://safeai-myanmar.netlify.app/'
     }
   ];
 
